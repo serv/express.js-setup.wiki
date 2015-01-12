@@ -40,3 +40,14 @@ Run these commands.
 $ sudo mkdir -p /data/db/
 $ sudo chown `id -u` /data/db
 ```
+
+### print all seeded data in mongo
+
+After seeding the database running the jake command, `$ jake db:seed`.
+
+```
+$ mongo
+$ show dbs;
+$ show tables;
+$ db.user.find();
+```
